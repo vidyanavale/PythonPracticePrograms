@@ -1,0 +1,10 @@
+rollNo=int(input("Enter the RollNo:"))
+StudentName=input("Enter the Name of Student:")
+EnglishMarks=int(input("Enter the Marks of English:"))
+MathsMarks=int(input("Enter the marks of Maths:"))
+HindiMarks=int(input("Enter the marks of Hindi:"))
+TotalMarks =EnglishMarks+MathsMarks+HindiMarks
+averageMarks=round(TotalMarks/3,2)
+print("Roll No:",rollNo,"\n Student Name:",StudentName,"EnglishMarks:",EnglishMarks,"\nMathsMarks:",MathsMarks,"\nHindiMarks:",HindiMarks)
+print("Total Marks:",TotalMarks)
+print("Average Marks:",averageMarks)
